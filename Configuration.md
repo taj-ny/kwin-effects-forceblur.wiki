@@ -16,7 +16,7 @@ Fake blur works by drawing an already blurred image behind the window, resulting
 
 Current restrictions:
 - The image must be the same resolution as the screen
-- Settings from the *Blur* category are ignored, thus the image must be blurred manually in an image editor, such as GIMP
+- Settings from the *Blur* category are ignored, thus the image must be blurred manually in an image editor
 - No option to enable fake blur only for some windows
 
 # Force blur
