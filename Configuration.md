@@ -14,6 +14,8 @@ Enabled:
 # Fake blur
 Fake blur works by drawing an already blurred image behind the window, resulting in lower GPU usage, as KWin doesn't have to blur anything and it also doesn't have to paint everything behind the window.
 
+Supported image formats: BMP, GIF, JPG, JPEG, PNG.
+
 Current restrictions:
 - The image must be the same resolution as the screen
 - Settings from the *Blur* category are ignored, thus the image must be blurred manually in an image editor
@@ -25,12 +27,12 @@ Current restrictions:
 Whether to blur window decorations, including borders. This option should be enabled only if your window decoration doesn't support blur.
 
 ### Blur menus
-Doesn't work properly on Wayland.
+Currently broken on Wayland (#29).
 
 ### Paint windows as non-opaque
 Plasma 6 broke transparent color schemes. KWin won't paint anything behind opaque windows (even if you use a transparent color scheme, certain windows are still considered opaque), resulting in a black background or artifacts.
 
-This option marks force blurred windows as translucent.
+This option marks force blurred windows as translucent. It's not necessary to enable this when using fake blur.
 
 [Bug report](https://bugs.kde.org/show_bug.cgi?id=480608)
 
