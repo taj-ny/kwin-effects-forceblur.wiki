@@ -27,7 +27,7 @@ Current restrictions:
 Whether to blur window decorations, including borders. This option should be enabled only if your window decoration doesn't support blur.
 
 ### Blur menus
-Currently broken on Wayland (#29).
+Currently broken on Wayland ([#29](https://github.com/taj-ny/kwin-effects-forceblur/issues/29)).
 
 ### Paint windows as non-opaque
 Plasma 6 broke transparent color schemes. KWin won't paint anything behind opaque windows (even if you use a transparent color scheme, certain windows are still considered opaque), resulting in a black background or artifacts.
