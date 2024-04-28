@@ -17,9 +17,11 @@ Fake blur works by drawing an already blurred image behind the window, resulting
 Supported image formats: BMP, GIF, JPG, JPEG, PNG.
 
 Current restrictions:
-- The image must be the same resolution as the screen
+- When using multiple screens, they must have the same resolution and wallpaper
 - Settings from the *Blur* category are ignored, thus the image must be blurred manually in an image editor
 - No option to enable fake blur only for some windows
+
+It's recommended to disable the *Background Contrast* effect, as it may significantly alter the colors of the image.
 
 # Force blur
 
