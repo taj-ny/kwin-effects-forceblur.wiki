@@ -39,9 +39,9 @@ This option marks force blurred windows as translucent. It's not necessary to en
 [Bug report](https://bugs.kde.org/show_bug.cgi?id=480608)
 
 # Rounded corners
-Corners are rounded by subtracting areas from the blur region, so they may sometimes look ugly. Adding an outline to windows helps hide this.
+This only rounds the blur region, not the window. You'll also need an effect that rounds the window, such as [KDE-Rounded-Corners](https://github.com/matinlotfali/KDE-Rounded-Corners) or [LightlyShaders](https://github.com/a-parhom/LightlyShaders).
 
-![image](https://github.com/taj-ny/kwin-effects-forceblur/assets/79316397/efb2932b-ff19-494e-856a-92e45026beac)
+The corners will probably not perfectly match the window if you look closely. You can enable an outline to hide that.
 
-Smooth corners are [currently being worked on](https://github.com/taj-ny/kwin-effects-forceblur/pull/68).
+Anti-aliasing may currently be a bit buggy.
 
