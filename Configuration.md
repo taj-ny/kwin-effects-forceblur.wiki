@@ -32,9 +32,9 @@ Whether to blur window decorations, including borders. This option should be ena
 Currently broken on Wayland ([#29](https://github.com/taj-ny/kwin-effects-forceblur/issues/29)).
 
 ### Paint windows as non-opaque
-Plasma 6 broke transparent color schemes. KWin won't paint anything behind opaque windows (even if you use a transparent color scheme, certain windows are still considered opaque), resulting in a black background or artifacts.
+The Breeze application style doesn't mark the window as transparent when using a transparent color scheme, which results in KWin not painting anything behind the windows, resulting in a black background or artifacts.
 
-This option marks force blurred windows as translucent. It's not necessary to enable this when using fake blur.
+This option marks force blurred windows as translucent.
 
 [Bug report](https://bugs.kde.org/show_bug.cgi?id=480608)
 
