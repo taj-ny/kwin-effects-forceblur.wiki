@@ -1,3 +1,6 @@
+> [!NOTE]
+> Since v1.4.0, this page has been moved to [docs/configuration.md](https://github.com/taj-ny/kwin-effects-forceblur/blob/main/docs/configuration.md) and will not be updated anymore.
+
 This page contains additional information about some configuration options.
 
 # Blur
